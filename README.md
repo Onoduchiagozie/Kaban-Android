@@ -6,6 +6,6 @@ A React Native Android app for exploring Warhammer lore. Explorer answers questi
 
 Open the APK on a 64-bit Android phone. Open Kaban, choose Explorer, tap a suggested question, then tap Send. Live queries use TheForge’s ASP.NET Core gateway. Try the Scene Archive for an offline preview.
 
-Version 0.1.1 features the Forge Aquila launcher icon and Navy & Charcoal and White & Gold themes. Choose a palette in Settings. This is a development-signed portfolio build distributed outside Google Play.
+Version 0.1.2 adds query diagnostics, reply recovery, keyboard adjustments and an Account screen. Choose a palette in Settings. This is a development-signed portfolio build distributed outside Google Play.
 
 Unofficial fan project. Warhammer belongs to its respective rights holders.
